@@ -1,0 +1,129 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #5d5b5b, #db7474);
+    min-height: 100vh;
+    color: rgb(124, 206, 35);
+    padding: 2rem;
+    line-height: 1.5;
+}
+h1{
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color: white;
+
+
+}
+
+    h2{
+        font-size: 2rem; color: rgb(89, 86, 86);
+        margin-bottom: 1rem;
+    }
+    h3
+    {
+        
+        font-size: 1.5rem; color: green;
+    }
+    
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    max-width: 1000px;;
+     align-items: start;
+}
+section {
+    background: white;
+    padding: 1rem;
+    align-items: start;
+    border: 1px solid black;
+}
+form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+input
+{
+    flex: 1;
+    padding: 0.5rem 1rem;
+    border: 1px solid black;
+    border-radius: 999px;
+    font: inherit;
+
+}
+button:hover
+{
+    background: rgb(54, 217, 246);
+    color: white;
+    transform: translateY(-2px);
+}
+p{
+    margin-bottom: 1rem;
+    color: #888;
+}
+u1{
+    list-style: none;
+}
+footer
+{
+    margin-top: 1rem;
+
+}
+nav
+{
+    display: flex;
+    gap: 0.5rem;
+
+}
+section {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.12);
+}
+section:nth-child(1) {
+    background: #f9f9f9;
+}
+section:last-of-type h2{
+    font-size: 5rem;
+    text-align: center;
+    letter-spacing: 2px;
+}
+button
+{
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 999px;
+    background: #1c0101;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+footer button
+{
+    background: #6ae05a;
+    color: #333;
+    margin-top: 0.5rem;
+}
+time {
+    display: block;
+    font-size: 5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: #111;
+}
+button {
+    transition: transform 0.15s, background 0.15s;
+}
+button:hover {
+    transform: translateY(-2px);
+    
+}
+button:active {
+    transform: translateY(0);
+}

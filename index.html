@@ -4,31 +4,62 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>To do list</title>
+    <link rel = "stylesheet" href = "style.css">
 </head>
+
 <body>
-    <h1> focus</h1>
-    <h2> my tasks</h2> 
+    <header>
+    <h1> FocusGoat</h1>
+   </header>
     <main>
         <section>
-            <h3>current tasks</h3>
+            <h2>My current tasks</h2>
             <form>
                 <input type="text" name="task" placeholder="whats your current task">
+                <button>add</button>
             </form>
+            <nav aria-label = "Task filters">
+                <button data-filter = "all">All</button>
+                <button data-filter = "active">Active</button>
+                <button data-filter = "completed">Completed</button>
+            </nav>
+           
         <ul></ul>
         <footer>
+            <span></span>
             <button>done</button>
 
         </footer>
         </section>
         <section>
-            <nav>
-                <button> data-mode ="focus">Focus</button>
-                <button> data-mode ="shortbreak">ShortBreak</button>
+            <nav aria-label = "Timer modes">
+                <button data-mode ="focus">Focus</button>
+                <button data-mode ="shortbreak">ShortBreak</button>
+                <button data-mode ="longbreak">LongBreak</button>
             </nav>
+            <h3> pick your task to focus on</h3>
+            <time>25:00</time>
+            <div>
+                <button>start</button>
+                <button disabled>pause</button>
+                <button> Reset</button>
+            </div>
+            <p></p>
+            <details>
+                <summary>Settings</summary>
+                <form>
+                    <label> Focus (min) <input name = "focus" type="number" value="25"></label>
+                    <label> Short Break (min) <input name = "shortbreak" type="number" value="5"></label>
+                    <label> Long Break (min) <input name = "longbreak" type="number" value="15"></label>
+                    <button>save</button>
+                </form>
+            </details>
+
         </section>
     </main>
-    </body>
     
     
+    <script src = "js/script.js"></script>
+
 </body>
 </html>
