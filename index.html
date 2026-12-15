@@ -3,63 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To do list</title>
-    <link rel = "stylesheet" href = "style.css">
+    <title>FocusGoat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:,">
 </head>
-
 <body>
-    <header>
-    <h1> FocusGoat</h1>
-   </header>
+    <header><h1>FocusGoat</h1></header>
     <main>
-        <section>
+        <section class="task-panel">
             <h2>My current tasks</h2>
-            <form>
-                <input type="text" name="task" placeholder="whats your current task">
-                <button>add</button>
+            <form id="task-form">
+                <input name="task" type="text" placeholder="What's your current task?" aria-label="New task" maxlength="160" required>
+                <button type="submit">Add</button>
             </form>
-            <nav aria-label = "Task filters">
-                <button data-filter = "all">All</button>
-                <button data-filter = "active">Active</button>
-                <button data-filter = "completed">Completed</button>
+            <nav aria-label="Task filters">
+                <button type="button" data-filter="all">All</button>
+                <button type="button" data-filter="active">Active</button>
+                <button type="button" data-filter="completed">Completed</button>
             </nav>
-           
-        <ul></ul>
-        <footer>
-            <span></span>
-            <button>done</button>
-
-        </footer>
+            <ul id="task-list"></ul>
+            <p id="empty-message">No tasks yet.</p>
+            <footer>
+                <button type="button" id="clear-done">Clear completed</button>
+                <span><span id="count">0</span> tasks</span>
+            </footer>
         </section>
-        <section>
-            <nav aria-label = "Timer modes">
-                <button data-mode ="focus">Focus</button>
-                <button data-mode ="shortbreak">ShortBreak</button>
-                <button data-mode ="longbreak">LongBreak</button>
+
+        <section class="timer-panel" aria-label="Pomodoro timer">
+            <nav aria-label="Timer modes">
+                <button type="button" data-mode="focus">Focus</button>
+                <button type="button" data-mode="shortbreak">Short Break</button>
+                <button type="button" data-mode="longbreak">Long Break</button>
             </nav>
-            <h3> pick your task to focus on</h3>
-            <time>25:00</time>
-            <div>
-                <button>start</button>
-                <button disabled>pause</button>
-                <button> Reset</button>
+            <h2 id="active-task">Pick your task to focus on</h2>
+            <time id="timer" datetime="PT25M">25:00</time>
+            <div class="timer-controls">
+                <button type="button" id="start">Start</button>
+                <button type="button" id="pause" disabled>Pause</button>
+                <button type="button" id="reset">Reset</button>
             </div>
-            <p></p>
+            <p id="timer-status" role="status"></p>
             <details>
                 <summary>Settings</summary>
-                <form>
-                    <label> Focus (min) <input name = "focus" type="number" value="25"></label>
-                    <label> Short Break (min) <input name = "shortbreak" type="number" value="5"></label>
-                    <label> Long Break (min) <input name = "longbreak" type="number" value="15"></label>
-                    <button>save</button>
+                <form id="settings-form">
+                    <label>Focus (min)<input type="number" name="focus" min="1" max="180" value="25" required></label>
+                    <label>Short Break (min)<input type="number" name="shortbreak" min="1" max="180" value="5" required></label>
+                    <label>Long Break (min)<input type="number" name="longbreak" min="1" max="180" value="15" required></label>
+                    <button type="submit">Save</button>
                 </form>
             </details>
-
         </section>
     </main>
-    
-    
-    <script src = "js/script.js"></script>
-
+    <script type="module" src="./main.js"></script>
 </body>
 </html>
