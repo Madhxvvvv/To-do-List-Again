@@ -61,6 +61,13 @@ settingsForm.addEventListener("submit", event => {
     updateSettings(settingsForm);
 });
 
+document.addEventListener("keydown", event => {
+if(event.target.closest("input, textarea, select")) return;
+if(event.ctrlKey || event.metaKey) return;
+
+
+
+
 loadState();
 drawTasks();
 drawTimer();
